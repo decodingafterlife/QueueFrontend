@@ -1,1 +1,26 @@
-<p>queue-table works!</p>
+<div class="table-container">
+  <h2>Queue Records</h2>
+
+  <table *ngIf="records.length > 0; else noData">
+    <thead>
+      <tr>
+        <th>Queue Name</th>
+        <th>Document Type</th>
+        <th>Active Queues</th>
+        <th>Assigned Documents</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let record of records">
+        <td>{{ record.queueName }}</td>
+        <td>{{ record.documentType }}</td>
+        <td>{{ record.activeQueues }}</td>
+        <td>{{ record.assignedDocuments }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noData>
+    <p class="empty-message">No records found. Go add some!</p>
+  </ng-template>
+</div>

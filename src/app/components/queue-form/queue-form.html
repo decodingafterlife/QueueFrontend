@@ -1,1 +1,28 @@
-<p>queue-form works!</p>
+<div class="form-container">
+  <h2>Add New Queue Record</h2>
+  
+  <form (ngSubmit)="onSubmit()" #queueForm="ngForm">
+    
+    <div class="form-group">
+      <label>Queue Name:</label>
+      <input type="text" name="queueName" [(ngModel)]="record.queueName" required>
+    </div>
+
+    <div class="form-group">
+      <label>Document Type:</label>
+      <input type="text" name="documentType" [(ngModel)]="record.documentType" required>
+    </div>
+
+    <div class="form-group">
+      <label>Active Queues:</label>
+      <input type="number" name="activeQueues" [(ngModel)]="record.activeQueues" required>
+    </div>
+
+    <div class="form-group">
+      <label>Assigned Documents:</label>
+      <input type="number" name="assignedDocuments" [(ngModel)]="record.assignedDocuments" required>
+    </div>
+
+    <button type="submit" [disabled]="!queueForm.valid">Submit Record</button>
+  </form>
+</div>

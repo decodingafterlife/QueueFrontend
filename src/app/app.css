@@ -1,0 +1,17 @@
+.navbar {
+  padding: 15px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+.nav-btn {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.nav-btn:hover { background-color: #5a6268; }
+.nav-btn.active { background-color: #007bff; }

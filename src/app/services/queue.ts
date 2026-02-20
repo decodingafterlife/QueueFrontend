@@ -9,7 +9,7 @@ import { QueueRecord } from '../models/queue-record.model';
 export class QueueService {
   // Make sure this URL matches your .NET backend URL!
   // Check your launchSettings.json in .NET to confirm the port.
-  private apiUrl = 'https://localhost:7123/api/queue'; 
+  private apiUrl = 'https://localhost:7203/api/queue'; 
 
   constructor(private http: HttpClient) { }
 
